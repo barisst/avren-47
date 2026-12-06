@@ -1,0 +1,29 @@
+{
+  "asOf": "6 Aralık 2026 · Başlangıç",
+  "portfolios": {
+    "B": {
+      "analysis": "İlk seans analizi bekleniyor.",
+      "trades": [],
+      "cash": 1000,
+      "value": 1000,
+      "positions": [],
+      "history": []
+    },
+    "C": {
+      "analysis": "İlk seans analizi bekleniyor.",
+      "trades": [],
+      "cash": 1000,
+      "value": 1000,
+      "positions": [],
+      "history": []
+    },
+    "A": {
+      "analysis": "İlk seans analizi bekleniyor.",
+      "trades": [],
+      "cash": 1000,
+      "value": 1000,
+      "positions": [],
+      "history": []
+    }
+  }
+}
