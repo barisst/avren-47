@@ -1,8 +1,8 @@
 {
-  "asOf": "10 Aralık 2026 · İlk sanal alış · 14.51 New York",
+  "asOf": "10 Aralık 2026 · Kapanış",
   "portfolios": {
     "A": {
-      "analysis": "Nasdaq seans içi kotasyonları, Alpaca SIP 9 Aralık kapanışı ve SEC 10-Q. NVIDIA’nın gelir artışı, AeroVironment’ın kâra geçmesi ve Casey’s’in satış büyümesi alım tezini destekliyor. Piyasa genelindeki düşüş nedeniyle her hisseye 150 USD ayırdım. NVIDIA’da büyümenin, AVAV’da faaliyet kârlılığının ve CASY’de marjın kalıcı biçimde zayıflaması satış değerlendirmesini tetikler.",
+      "analysis": "BEKLE. NVIDIA, AeroVironment ve Casey’s pozisyonlarını koru. NVIDIA’nın gelir artışı güçlü, ancak kapanış %5,46 düştü. AeroVironment’ın kâra dönüşü ve Casey’s’in gelir büyümesi geçerli. SAIC’in faaliyet kârı %20,3 artmış olsa da AVAV ile benzer sektör maruziyeti getiriyor. Broadcom’un sonuçları ve +%1,99 göreli gücü izlensin, NVIDIA ile yarı iletken yoğunlaşmasını bu seansta artırma. Costco’nun kapanış sonrası bildirimi sonrasındaki fiyat tepkisini izle. NVIDIA gelir büyümesinde, AVAV faaliyet kârında veya Casey’s marjında kalıcı zayıflama satış değerlendirmesini tetikler. Kaynaklar: Alpaca SIP, SEC EDGAR ve tarihli şirket haberleri.",
       "trades": [
         [
           "2026-12-10",
@@ -27,29 +27,34 @@
         ]
       ],
       "cash": 550,
-      "value": 998.98,
+      "value": 999.33,
       "positions": [
         [
           "NVDA",
           1.18383749,
-          149.85
+          148.65
         ],
         [
           "AVAV",
           1.06959421,
-          149.42
+          149.57
         ],
         [
           "CASY",
           0.20383061,
-          149.71
+          151.1
         ]
       ],
-      "history": [],
-      "dailySummary": "NVIDIA, AeroVironment ve Casey’s aldık. Piyasa düşerken bu üç şirketin son sonuçlarında iyileşme gördük ve paranın %55’ini nakitte bıraktık."
+      "history": [
+        [
+          "2026-12-10",
+          999.33
+        ]
+      ],
+      "dailySummary": "Seans içinde aldığımız NVIDIA, AeroVironment ve Casey’s hisselerini kapanışta tuttuk. Piyasa genel olarak düşerken yeni alım yapmadık ve 550 dolar nakdi koruduk."
     },
     "B": {
-      "analysis": "Nasdaq seans içi kotasyonları, Alpaca SIP 9 Aralık kapanışı ve SEC 10-Q. NVIDIA ve Chewy’de gelir ile faaliyet kârı birlikte arttı. AVAV’ın son keskin yükselişi ve CASY’nin satışlarına göre daha yavaş kâr artışı nedeniyle bu iki hisseyi dışarıda bıraktım. Büyüme ve faaliyet kârı birlikte zayıflarsa pozisyonları yeniden değerlendiririm.",
+      "analysis": "BEKLE. NVIDIA ve Chewy pozisyonlarını koru, nakdi kullanma. NVIDIA’nın %5,46 düşüşünde geniş teknoloji satışı da etkili bir bağlam, fakat düşüş riskini artırdığı için ekleme yapma. Chewy’de faaliyet kârı %66,6 artarken son çeyrekte nakit 675,4 milyon USD’den 610,7 milyon USD’ye geriledi. İşletme kârı ve nakit akışını birlikte izle. Copart %4,48 yükseldi ancak çeyreklik net kârı %19,0 düştü. Viking %15,57 yükseldi ancak alım ilgisi haberlerde söylenti düzeyindeydi. Lululemon’da satış ve kâr geriledi. CIEN’in %11,61 düşüşü ve yeni sonuçlarındaki piyasa tepkisi iştahı sınırlıyor. NVIDIA’da talep ve kârın, Chewy’de faaliyet kârı ile nakdin birlikte kalıcı zayıflaması satış değerlendirmesini tetikler. Kaynaklar: Alpaca SIP, SEC EDGAR ve tarihli şirket haberleri.",
       "trades": [
         [
           "2026-12-10",
@@ -67,24 +72,29 @@
         ]
       ],
       "cash": 700,
-      "value": 999.64,
+      "value": 999.44,
       "positions": [
         [
           "NVDA",
           1.18383749,
-          149.85
+          148.65
         ],
         [
           "CHWY",
           5.84895198,
-          149.79
+          150.79
         ]
       ],
-      "history": [],
-      "dailySummary": "NVIDIA ve Chewy aldık. İki şirketin de hem satışları hem faaliyet kârı arttı. Paranın %70’i nakitte kaldı."
+      "history": [
+        [
+          "2026-12-10",
+          999.44
+        ]
+      ],
+      "dailySummary": "Seans içinde aldığımız NVIDIA ve Chewy’yi tuttuk. NVIDIA sert düştüğü ve Chewy’nin son çeyrekte nakdi azaldığı için yeni alım yapmadık. 700 dolar nakit kaldı."
     },
     "C": {
-      "analysis": "Nasdaq seans içi kotasyonları, Alpaca SIP 9 Aralık kapanışı ve SEC 10-Q. B ile aynı hisseleri ve %70 hedef nakdi korudum. Chewy’nin yaklaşık %3,2 faaliyet marjı ve daha sınırlı kâr tamponu nedeniyle NVIDIA’ya 180 USD, Chewy’ye 120 USD ayırdım. Faaliyet sonuçları tezi zayıflatırsa ağırlıklar yeniden değerlendirilir.",
+      "analysis": "BEKLE. B ile aynı NVIDIA ve Chewy hisselerini, aynı %70 nakit hedefini ve başlangıç dağılımını koru. NVIDIA’ya daha yüksek ağırlık verme gerekçesi finansal kâr tamponu. NVIDIA’nın sert düşüşü nedeniyle bugün ağırlığını artırma. Chewy’nin faaliyet marjı yaklaşık %3,2 olduğundan, olası marj zayıflaması bu hissede daha küçük payı destekliyor. B veya C’de yeni emir yok. Kaynaklar: Alpaca SIP, SEC EDGAR ve tarihli şirket haberleri.",
       "trades": [
         [
           "2026-12-10",
@@ -102,21 +112,26 @@
         ]
       ],
       "cash": 700,
-      "value": 999.65,
+      "value": 999.01,
       "positions": [
         [
           "NVDA",
           1.42060499,
-          179.82
+          178.39
         ],
         [
           "CHWY",
           4.67916158,
-          119.83
+          120.63
         ]
       ],
-      "history": [],
-      "dailySummary": "NVIDIA ve Chewy aldık. Chewy’nin satışlarından kâra kalan payı daha düşük olduğu için NVIDIA’ya daha fazla ayırdık. Paranın %70’i nakitte kaldı."
+      "history": [
+        [
+          "2026-12-10",
+          999.01
+        ]
+      ],
+      "dailySummary": "NVIDIA ve Chewy’yi tuttuk. B ile aynı hisseleri koruduk, NVIDIA’nın ağırlığı daha yüksek kaldı. Piyasa düşerken 700 dolar nakdi koruduk."
     }
   }
 }
