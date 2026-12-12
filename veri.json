@@ -1,149 +1,589 @@
 {
-  "asOf": "11 Aralık 2026 · Kapanış",
-  "portfolios": {
+  "version": 2,
+  "date": null,
+  "next": "2026-12-14",
+  "time": null,
+  "n": 0,
+  "signals": null,
+  "count": null,
+  "missed": null,
+  "end": "2027-12-14",
+  "books": {
     "A": {
-      "analysis": "AL. Chewy’nin 11 Aralık SEC 8-K bildirimi, BC Partners bağlantılı satıcıdan 8.333.333 adet A sınıfı adi hissenin hisse başına 24 USD ve toplam yaklaşık 200 milyon USD bedelle alınacağını, kapanışın 14 Aralık’ta beklendiğini bildiriyor. Tamamlanırsa payların iptali hisse başına ekonomik payı artırabilir. Son 10-Q’da satışların %8,3 ve faaliyet kârının %66,6 artması tezi destekliyor. CHWY kapanışı 26,72 USD ve günlük değişim +%3,65. Geri alımın nakit yükü nedeniyle yeni pozisyon 150 USD ile sınırlı. AeroVironment, Casey’s ve NVIDIA pozisyonları korunuyor. Broadcom’un güçlü sonuçlarına rağmen +%8,72 hareket sonrası yarı iletken yoğunluğunu artırma. Ciena’nın yıllık geliri %35,6 arttı, fakat +%4,04 tepki önceki düşüşü karşılamadı. United’ın +%10,81 hareketi petrol düşüşüne duyarlı. Costco ve RH fiyat tepkileri yeni alımı desteklemedi. Geri alım iptal edilirse veya Chewy faaliyet kârı ve nakit akışı birlikte bozulursa satışı yeniden değerlendir. Kaynaklar: Alpaca SIP, SEC EDGAR ve tarihli şirket haberleri.",
-      "trades": [
-        [
-          "2026-12-10",
-          "NVDA",
-          "Alış",
-          1.18383749,
-          126.70658
-        ],
-        [
-          "2026-12-10",
-          "AVAV",
-          "Alış",
-          1.06959421,
-          140.2401
-        ],
-        [
-          "2026-12-10",
-          "CASY",
-          "Alış",
-          0.20383061,
-          735.90517
-        ]
-      ],
-      "cash": 550,
-      "value": 997.07,
-      "positions": [
-        [
-          "NVDA",
-          1.18383749,
-          150.97
-        ],
-        [
-          "AVAV",
-          1.06959421,
-          145.27
-        ],
-        [
-          "CASY",
-          0.20383061,
-          150.82
-        ]
-      ],
-      "history": [
-        [
-          "2026-12-10",
-          999.33
-        ],
-        [
-          "2026-12-11",
-          997.07
-        ]
-      ],
-      "dailySummary": "Bugün mevcut üç hisseyi tuttuk. Hisse geri alımı ve iyileşen şirket sonuçları nedeniyle Chewy için sonraki açılışa 150 dolarlık sanal alım kararı aldık. İşlem henüz gerçekleşmedi."
+      "name": "Yeni gelişmeler",
+      "stats": {
+        "value": 1000,
+        "dd": 0,
+        "draw": 0.0,
+        "fees": 0.0,
+        "count": 0,
+        "cashRate": 1,
+        "win": null,
+        "pf": null,
+        "sharpe": null,
+        "sortino": null
+      },
+      "cash": 1000.0,
+      "positions": [],
+      "target": null,
+      "reason": "",
+      "history": [],
+      "trades": [],
+      "contribution": {}
     },
     "B": {
-      "analysis": "BEKLE. NVIDIA ve Chewy’yi koru, yeni alım yapma. Chewy’nin 200 milyon USD’lik geri alımı, son çeyrek sonunda bildirilen 610,7 milyon USD nakdin yaklaşık üçte birine denk geliyor. Bu büyüklük, hisse sayısındaki azalmanın sağlayabileceği faydayı sınırlayan bir nakit riski. Açıklamayı mevcut Chewy pozisyonunda ekleme gerekçesi sayma. NVIDIA %1,56 toparlandı, fakat Çin erişimine ilişkin yeni haber ve yarı iletken yoğunlaşması ek alımı desteklemiyor. Broadcom, Ciena ve United’daki hareketleri izle. RH’nin aşağı yönlü satış beklentisi ve Costco’nun %1,64 düşüşü yeni pozisyonu desteklemedi. NVIDIA talep ve kârı, Chewy faaliyet kârı ve nakit akışı birlikte kalıcı zayıflarsa satışı değerlendir. Kaynaklar: Alpaca SIP, SEC EDGAR ve tarihli şirket haberleri.",
-      "trades": [
-        [
-          "2026-12-10",
-          "NVDA",
-          "Alış",
-          1.18383749,
-          126.70658
-        ],
-        [
-          "2026-12-10",
-          "CHWY",
-          "Alış",
-          5.84895198,
-          25.64562
-        ]
-      ],
-      "cash": 700,
-      "value": 1007.26,
-      "positions": [
-        [
-          "NVDA",
-          1.18383749,
-          150.97
-        ],
-        [
-          "CHWY",
-          5.84895198,
-          156.28
-        ]
-      ],
-      "history": [
-        [
-          "2026-12-10",
-          999.44
-        ],
-        [
-          "2026-12-11",
-          1007.26
-        ]
-      ],
-      "dailySummary": "NVIDIA ve Chewy’yi tuttuk. Chewy’nin geri alımının şirket nakdine getireceği yük nedeniyle yeni hisse almadık. 700 dolar nakdimiz kaldı."
+      "name": "Risk elemesi",
+      "stats": {
+        "value": 1000,
+        "dd": 0,
+        "draw": 0.0,
+        "fees": 0.0,
+        "count": 0,
+        "cashRate": 1,
+        "win": null,
+        "pf": null,
+        "sharpe": null,
+        "sortino": null
+      },
+      "cash": 1000.0,
+      "positions": [],
+      "target": null,
+      "reason": "",
+      "history": [],
+      "trades": [],
+      "contribution": {}
     },
     "C": {
-      "analysis": "BEKLE. B ile aynı NVIDIA ve Chewy hisselerini ve %70 nakit hedefini koru. Yeni emir yok. Başlangıçtaki daha büyük NVIDIA pozisyonu kârlılık tamponuna dayanıyor. Chewy’nin yeniden alım için kullanacağı nakit göz önüne alındığında Chewy ağırlığı artırılmadı. Kaynaklar: Alpaca SIP, SEC EDGAR ve tarihli şirket haberleri.",
-      "trades": [
-        [
-          "2026-12-10",
-          "NVDA",
-          "Alış",
-          1.42060499,
-          126.70658
-        ],
-        [
-          "2026-12-10",
-          "CHWY",
-          "Alış",
-          4.67916158,
-          25.64562
-        ]
-      ],
-      "cash": 700,
-      "value": 1006.2,
-      "positions": [
-        [
-          "NVDA",
-          1.42060499,
-          181.17
-        ],
-        [
-          "CHWY",
-          4.67916158,
-          125.03
-        ]
-      ],
-      "history": [
-        [
-          "2026-12-10",
-          999.01
-        ],
-        [
-          "2026-12-11",
-          1006.2
-        ]
-      ],
-      "dailySummary": "NVIDIA ve Chewy’yi tuttuk, yeni alım yapmadık. B ile aynı hisseleri ve nakit hedefini koruduk. NVIDIA’nın portföydeki payı daha yüksek kaldı."
+      "name": "Güvene göre dağılım",
+      "stats": {
+        "value": 1000,
+        "dd": 0,
+        "draw": 0.0,
+        "fees": 0.0,
+        "count": 0,
+        "cashRate": 1,
+        "win": null,
+        "pf": null,
+        "sharpe": null,
+        "sortino": null
+      },
+      "cash": 1000.0,
+      "positions": [],
+      "target": null,
+      "reason": "",
+      "history": [],
+      "trades": [],
+      "contribution": {}
+    },
+    "D": {
+      "name": "Momentum",
+      "stats": {
+        "value": 1000,
+        "dd": 0,
+        "draw": 0.0,
+        "fees": 0.0,
+        "count": 0,
+        "cashRate": 1,
+        "win": null,
+        "pf": null,
+        "sharpe": null,
+        "sortino": null
+      },
+      "cash": 1000.0,
+      "positions": [],
+      "target": null,
+      "reason": "",
+      "history": [],
+      "trades": [],
+      "contribution": {}
+    },
+    "E": {
+      "name": "Kalite ve değer",
+      "stats": {
+        "value": 1000,
+        "dd": 0,
+        "draw": 0.0,
+        "fees": 0.0,
+        "count": 0,
+        "cashRate": 1,
+        "win": null,
+        "pf": null,
+        "sharpe": null,
+        "sortino": null
+      },
+      "cash": 1000.0,
+      "positions": [],
+      "target": null,
+      "reason": "",
+      "history": [],
+      "trades": [],
+      "contribution": {}
+    },
+    "F": {
+      "name": "Karma model",
+      "stats": {
+        "value": 1000,
+        "dd": 0,
+        "draw": 0.0,
+        "fees": 0.0,
+        "count": 0,
+        "cashRate": 1,
+        "win": null,
+        "pf": null,
+        "sharpe": null,
+        "sortino": null
+      },
+      "cash": 1000.0,
+      "positions": [],
+      "target": null,
+      "reason": "",
+      "history": [],
+      "trades": [],
+      "contribution": {}
+    },
+    "SPY": {
+      "name": "S&P 500",
+      "stats": {
+        "value": 1000,
+        "dd": 0,
+        "draw": 0.0,
+        "fees": 0.0,
+        "count": 0,
+        "cashRate": 1,
+        "win": null,
+        "pf": null,
+        "sharpe": null,
+        "sortino": null
+      },
+      "cash": 1000.0,
+      "positions": [],
+      "target": null,
+      "reason": "",
+      "history": [],
+      "trades": [],
+      "contribution": {}
+    },
+    "QQQ": {
+      "name": "Nasdaq 100",
+      "stats": {
+        "value": 1000,
+        "dd": 0,
+        "draw": 0.0,
+        "fees": 0.0,
+        "count": 0,
+        "cashRate": 1,
+        "win": null,
+        "pf": null,
+        "sharpe": null,
+        "sortino": null
+      },
+      "cash": 1000.0,
+      "positions": [],
+      "target": null,
+      "reason": "",
+      "history": [],
+      "trades": [],
+      "contribution": {}
     }
-  }
+  },
+  "archive": {
+    "asOf": "11 Aralık 2026 · Kapanış",
+    "portfolios": {
+      "A": {
+        "analysis": "AL. Chewy’nin 11 Aralık SEC 8-K bildirimi, BC Partners bağlantılı satıcıdan 8.333.333 adet A sınıfı adi hissenin hisse başına 24 USD ve toplam yaklaşık 200 milyon USD bedelle alınacağını, kapanışın 14 Aralık’ta beklendiğini bildiriyor. Tamamlanırsa payların iptali hisse başına ekonomik payı artırabilir. Son 10-Q’da satışların %8,3 ve faaliyet kârının %66,6 artması tezi destekliyor. CHWY kapanışı 26,72 USD ve günlük değişim +%3,65. Geri alımın nakit yükü nedeniyle yeni pozisyon 150 USD ile sınırlı. AeroVironment, Casey’s ve NVIDIA pozisyonları korunuyor. Broadcom’un güçlü sonuçlarına rağmen +%8,72 hareket sonrası yarı iletken yoğunluğunu artırma. Ciena’nın yıllık geliri %35,6 arttı, fakat +%4,04 tepki önceki düşüşü karşılamadı. United’ın +%10,81 hareketi petrol düşüşüne duyarlı. Costco ve RH fiyat tepkileri yeni alımı desteklemedi. Geri alım iptal edilirse veya Chewy faaliyet kârı ve nakit akışı birlikte bozulursa satışı yeniden değerlendir. Kaynaklar: Alpaca SIP, SEC EDGAR ve tarihli şirket haberleri.",
+        "trades": [
+          [
+            "2026-12-10",
+            "NVDA",
+            "Alış",
+            1.18383749,
+            126.70658
+          ],
+          [
+            "2026-12-10",
+            "AVAV",
+            "Alış",
+            1.06959421,
+            140.2401
+          ],
+          [
+            "2026-12-10",
+            "CASY",
+            "Alış",
+            0.20383061,
+            735.90517
+          ]
+        ],
+        "cash": 550,
+        "value": 997.07,
+        "positions": [
+          [
+            "NVDA",
+            1.18383749,
+            150.97
+          ],
+          [
+            "AVAV",
+            1.06959421,
+            145.27
+          ],
+          [
+            "CASY",
+            0.20383061,
+            150.82
+          ]
+        ],
+        "history": [
+          [
+            "2026-12-10",
+            999.33
+          ],
+          [
+            "2026-12-11",
+            997.07
+          ]
+        ],
+        "dailySummary": "Bugün mevcut üç hisseyi tuttuk. Hisse geri alımı ve iyileşen şirket sonuçları nedeniyle Chewy için sonraki açılışa 150 dolarlık sanal alım kararı aldık. İşlem henüz gerçekleşmedi."
+      },
+      "B": {
+        "analysis": "BEKLE. NVIDIA ve Chewy’yi koru, yeni alım yapma. Chewy’nin 200 milyon USD’lik geri alımı, son çeyrek sonunda bildirilen 610,7 milyon USD nakdin yaklaşık üçte birine denk geliyor. Bu büyüklük, hisse sayısındaki azalmanın sağlayabileceği faydayı sınırlayan bir nakit riski. Açıklamayı mevcut Chewy pozisyonunda ekleme gerekçesi sayma. NVIDIA %1,56 toparlandı, fakat Çin erişimine ilişkin yeni haber ve yarı iletken yoğunlaşması ek alımı desteklemiyor. Broadcom, Ciena ve United’daki hareketleri izle. RH’nin aşağı yönlü satış beklentisi ve Costco’nun %1,64 düşüşü yeni pozisyonu desteklemedi. NVIDIA talep ve kârı, Chewy faaliyet kârı ve nakit akışı birlikte kalıcı zayıflarsa satışı değerlendir. Kaynaklar: Alpaca SIP, SEC EDGAR ve tarihli şirket haberleri.",
+        "trades": [
+          [
+            "2026-12-10",
+            "NVDA",
+            "Alış",
+            1.18383749,
+            126.70658
+          ],
+          [
+            "2026-12-10",
+            "CHWY",
+            "Alış",
+            5.84895198,
+            25.64562
+          ]
+        ],
+        "cash": 700,
+        "value": 1007.26,
+        "positions": [
+          [
+            "NVDA",
+            1.18383749,
+            150.97
+          ],
+          [
+            "CHWY",
+            5.84895198,
+            156.28
+          ]
+        ],
+        "history": [
+          [
+            "2026-12-10",
+            999.44
+          ],
+          [
+            "2026-12-11",
+            1007.26
+          ]
+        ],
+        "dailySummary": "NVIDIA ve Chewy’yi tuttuk. Chewy’nin geri alımının şirket nakdine getireceği yük nedeniyle yeni hisse almadık. 700 dolar nakdimiz kaldı."
+      },
+      "C": {
+        "analysis": "BEKLE. B ile aynı NVIDIA ve Chewy hisselerini ve %70 nakit hedefini koru. Yeni emir yok. Başlangıçtaki daha büyük NVIDIA pozisyonu kârlılık tamponuna dayanıyor. Chewy’nin yeniden alım için kullanacağı nakit göz önüne alındığında Chewy ağırlığı artırılmadı. Kaynaklar: Alpaca SIP, SEC EDGAR ve tarihli şirket haberleri.",
+        "trades": [
+          [
+            "2026-12-10",
+            "NVDA",
+            "Alış",
+            1.42060499,
+            126.70658
+          ],
+          [
+            "2026-12-10",
+            "CHWY",
+            "Alış",
+            4.67916158,
+            25.64562
+          ]
+        ],
+        "cash": 700,
+        "value": 1006.2,
+        "positions": [
+          [
+            "NVDA",
+            1.42060499,
+            181.17
+          ],
+          [
+            "CHWY",
+            4.67916158,
+            125.03
+          ]
+        ],
+        "history": [
+          [
+            "2026-12-10",
+            999.01
+          ],
+          [
+            "2026-12-11",
+            1006.2
+          ]
+        ],
+        "dailySummary": "NVIDIA ve Chewy’yi tuttuk, yeni alım yapmadık. B ile aynı hisseleri ve nakit hedefini koruduk. NVIDIA’nın portföydeki payı daha yüksek kaldı."
+      }
+    }
+  },
+  "research": [
+    {
+      "start": "2017-01-04",
+      "end": "2026-12-11",
+      "sessions": 2499,
+      "fee": 0.001,
+      "results": {
+        "D": {
+          "value": 1695.1791890262075,
+          "dd": -0.20947869600282654,
+          "draw": -0.0583729611840379,
+          "fees": 57.96176486971512,
+          "count": 596,
+          "cashRate": 0.2315980109203879,
+          "win": 0.7987421383647799,
+          "pf": 1.9653566130046354,
+          "sharpe": 0.5096363925136067,
+          "sortino": 0.6919592606011868,
+          "annual": 0.05466413928577607,
+          "years": {
+            "2017": 0.14582573400535215,
+            "2018": -0.042787875976687983,
+            "2019": 0.07898587963447756,
+            "2020": -0.03735183979287837,
+            "2021": 0.2005863397866956,
+            "2022": -0.003512763314841849,
+            "2023": 0.010999787578100939,
+            "2024": 0.12749139785319397,
+            "2025": 0.013375747714935438,
+            "2026": 0.07672688471654543
+          }
+        },
+        "SPY": {
+          "value": 3619.383647122898,
+          "dd": -0.33793888166449937,
+          "draw": -0.09472589816324195,
+          "fees": 0.9990009990009989,
+          "count": 1,
+          "cashRate": 2.220446049250313e-16,
+          "win": null,
+          "pf": null,
+          "sharpe": 0.812272550949949,
+          "sortino": 1.1391160687688888,
+          "annual": 0.13849965367896444,
+          "years": {
+            "2017": 0.20493879162395134,
+            "2018": -0.04961669505962518,
+            "2019": 0.3113600717006497,
+            "2020": 0.18453336978436918,
+            "2021": 0.28601102039638815,
+            "2022": -0.18175292191040227,
+            "2023": 0.26176833447566805,
+            "2024": 0.2488538339525892,
+            "2025": 0.17718699979121721,
+            "2026": 0.042403192432751924
+          }
+        },
+        "QQQ": {
+          "value": 5723.882557514043,
+          "dd": -0.3500255493101687,
+          "draw": -0.15676750125055927,
+          "fees": 0.9990009990009989,
+          "count": 1,
+          "cashRate": 0.0,
+          "win": null,
+          "pf": null,
+          "sharpe": 0.8780901186960766,
+          "sortino": 1.2452571710575735,
+          "annual": 0.19235557412138715,
+          "years": {
+            "2017": 0.31210471103136594,
+            "2018": -0.0012258240261509012,
+            "2019": 0.38960861857357165,
+            "2020": 0.48621197252208037,
+            "2021": 0.2741919508732542,
+            "2022": -0.3245582214852051,
+            "2023": 0.5485269295688202,
+            "2024": 0.25577823469665817,
+            "2025": 0.20772508482600816,
+            "2026": 0.04630688314658138
+          }
+        }
+      }
+    },
+    {
+      "start": "2017-01-04",
+      "end": "2026-12-11",
+      "sessions": 2499,
+      "fee": 0.0025,
+      "results": {
+        "D": {
+          "value": 1593.371076662999,
+          "dd": -0.21629468595061052,
+          "draw": -0.05869802475569719,
+          "fees": 138.59192809208992,
+          "count": 596,
+          "cashRate": 0.2383193891509312,
+          "win": 0.796875,
+          "pf": 1.8020901911935832,
+          "sharpe": 0.45867782991262274,
+          "sortino": 0.6221034256899873,
+          "annual": 0.048097553331933884,
+          "years": {
+            "2017": 0.13435730786781797,
+            "2018": -0.04914785572261082,
+            "2019": 0.07927414286882706,
+            "2020": -0.042502856752308804,
+            "2021": 0.19209611415599914,
+            "2022": -0.008839084874450065,
+            "2023": -0.0004766562687058551,
+            "2024": 0.12211733182522067,
+            "2025": 0.00851024971864156,
+            "2026": 0.0695912419039546
+          }
+        },
+        "SPY": {
+          "value": 3613.9681104937868,
+          "dd": -0.33793888166449937,
+          "draw": -0.09472589816324184,
+          "fees": 2.493765586034913,
+          "count": 1,
+          "cashRate": 0.0,
+          "win": null,
+          "pf": null,
+          "sharpe": 0.8114366627167329,
+          "sortino": 1.1379346204704635,
+          "annual": 0.13832775743445258,
+          "years": {
+            "2017": 0.20313589068885318,
+            "2018": -0.04961669505962529,
+            "2019": 0.31136007170064994,
+            "2020": 0.18453336978436918,
+            "2021": 0.28601102039638815,
+            "2022": -0.18175292191040227,
+            "2023": 0.2617683344756683,
+            "2024": 0.24885383395258898,
+            "2025": 0.17718699979121721,
+            "2026": 0.042403192432751924
+          }
+        },
+        "QQQ": {
+          "value": 5715.318144709783,
+          "dd": -0.3500255493101686,
+          "draw": -0.15676750125055938,
+          "fees": 2.493765586034913,
+          "count": 1,
+          "cashRate": 0.0,
+          "win": null,
+          "pf": null,
+          "sharpe": 0.877438753712022,
+          "sortino": 1.2443269870645834,
+          "annual": 0.19217554644667345,
+          "years": {
+            "2017": 0.3101414620871794,
+            "2018": -0.0012258240261510123,
+            "2019": 0.38960861857357165,
+            "2020": 0.48621197252208015,
+            "2021": 0.27419195087325443,
+            "2022": -0.32455822148520486,
+            "2023": 0.54852692956882,
+            "2024": 0.25577823469665817,
+            "2025": 0.20772508482600816,
+            "2026": 0.04630688314658138
+          }
+        }
+      }
+    },
+    {
+      "start": "2017-01-04",
+      "end": "2026-12-11",
+      "sessions": 2499,
+      "fee": 0,
+      "results": {
+        "D": {
+          "value": 1804.6937084271858,
+          "dd": -0.2081216908321024,
+          "draw": -0.05815646884531278,
+          "fees": 0.0,
+          "count": 596,
+          "cashRate": 0.22741653571587028,
+          "win": 0.8057324840764332,
+          "pf": 2.143040115916024,
+          "sharpe": 0.5602607294986002,
+          "sortino": 0.7632482542001993,
+          "annual": 0.061343136020900024,
+          "years": {
+            "2017": 0.15353478095291395,
+            "2018": -0.05010467383515005,
+            "2019": 0.08962287327347784,
+            "2020": -0.033902875975972746,
+            "2021": 0.21692340400713306,
+            "2022": 5.2509228114949735e-05,
+            "2023": 0.03236855349009127,
+            "2024": 0.13262369588878298,
+            "2025": 0.016630914059573954,
+            "2026": 0.08150937730530039
+          }
+        },
+        "SPY": {
+          "value": 3623.003030770021,
+          "dd": -0.33793888166449937,
+          "draw": -0.09472589816324184,
+          "fees": 0.0,
+          "count": 1,
+          "cashRate": 0.0,
+          "win": null,
+          "pf": null,
+          "sharpe": 0.8128280060549499,
+          "sortino": 1.1399056700483332,
+          "annual": 0.13861440878461018,
+          "years": {
+            "2017": 0.2061437304155751,
+            "2018": -0.04961669505962529,
+            "2019": 0.3113600717006497,
+            "2020": 0.1845333697843694,
+            "2021": 0.2860110203963879,
+            "2022": -0.18175292191040215,
+            "2023": 0.26176833447566805,
+            "2024": 0.24885383395258898,
+            "2025": 0.17718699979121721,
+            "2026": 0.042403192432751924
+          }
+        },
+        "QQQ": {
+          "value": 5729.606440071558,
+          "dd": -0.3500255493101685,
+          "draw": -0.15676750125055927,
+          "fees": 0.0,
+          "count": 1,
+          "cashRate": 0.0,
+          "win": null,
+          "pf": null,
+          "sharpe": 0.8785233542912678,
+          "sortino": 1.2458788440262225,
+          "annual": 0.19247575763609737,
+          "years": {
+            "2017": 0.3134168157423973,
+            "2018": -0.0012258240261511233,
+            "2019": 0.38960861857357165,
+            "2020": 0.48621197252208015,
+            "2021": 0.27419195087325443,
+            "2022": -0.32455822148520497,
+            "2023": 0.54852692956882,
+            "2024": 0.25577823469665817,
+            "2025": 0.20772508482600816,
+            "2026": 0.04630688314658138
+          }
+        }
+      }
+    }
+  ]
 }
