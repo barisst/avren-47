@@ -1,12 +1,12 @@
 {
   "version": 2,
-  "date": null,
-  "next": "2026-12-14",
-  "time": null,
+  "date": "2026-12-14",
+  "next": "2026-12-15",
+  "time": "2026-12-14T22:34:02.003510+00:00",
   "n": 0,
-  "signals": null,
-  "count": null,
-  "missed": null,
+  "signals": 1170,
+  "count": 12624,
+  "missed": false,
   "end": "2027-12-14",
   "books": {
     "A": {
@@ -25,8 +25,11 @@
       },
       "cash": 1000.0,
       "positions": [],
-      "target": null,
-      "reason": "",
+      "target": {
+        "AVGO": 0.15,
+        "CASY": 0.15
+      },
+      "reason": "Bugün işlem gerçekleşmedi. Satışları büyüyen Broadcom ve Casey’s için bir sonraki normal açılışta ayrı ayrı 150 dolarlık sanal alım hedefi belirlendi.",
       "history": [],
       "trades": [],
       "contribution": {}
@@ -47,8 +50,12 @@
       },
       "cash": 1000.0,
       "positions": [],
-      "target": null,
-      "reason": "",
+      "target": {
+        "V": 0.15,
+        "COST": 0.15,
+        "GE": 0.15
+      },
+      "reason": "Bugün işlem gerçekleşmedi. Nakit üretimi ve faaliyet kârı daha dayanıklı görünen Visa, Costco ve GE Aerospace için bir sonraki açılışa eşit alım hedefi kondu.",
       "history": [],
       "trades": [],
       "contribution": {}
@@ -69,8 +76,12 @@
       },
       "cash": 1000.0,
       "positions": [],
-      "target": null,
-      "reason": "",
+      "target": {
+        "V": 0.17667777397517037,
+        "COST": 0.18145753812823173,
+        "GE": 0.09186468789659782
+      },
+      "reason": "Bugün işlem gerçekleşmedi. B ile aynı üç hisse ve yüzde 55 nakit hedefi korundu. Daha düşük oynaklık ve risk değerlendirmesiyle Costco ve Visa’ya GE Aerospace’ten daha yüksek ağırlık verildi.",
       "history": [],
       "trades": [],
       "contribution": {}
@@ -91,8 +102,14 @@
       },
       "cash": 1000.0,
       "positions": [],
-      "target": null,
-      "reason": "",
+      "target": {
+        "MRNA": 0.2,
+        "KOD": 0.2,
+        "NTSK": 0.2,
+        "BRZE": 0.2,
+        "LIND": 0.2
+      },
+      "reason": "Pozitif, oynaklığa göre düzeltilmiş ivme ve yükselen uzun vadeli trend arandı. En güçlü beş uygun hisseye kadar seçim yapıldı.",
       "history": [],
       "trades": [],
       "contribution": {}
@@ -113,8 +130,11 @@
       },
       "cash": 1000.0,
       "positions": [],
-      "target": null,
-      "reason": "",
+      "target": {
+        "XOM": 0.15,
+        "V": 0.15
+      },
+      "reason": "Bugün işlem gerçekleşmedi. Fiyat ve kârlılık ölçütlerini birlikte karşılayan ExxonMobil ve Visa için bir sonraki açılışa eşit alım hedefi belirlendi.",
       "history": [],
       "trades": [],
       "contribution": {}
@@ -135,8 +155,10 @@
       },
       "cash": 1000.0,
       "positions": [],
-      "target": null,
-      "reason": "",
+      "target": {
+        "V": 0.0975
+      },
+      "reason": "Bugün işlem gerçekleşmedi. Karma puanda Visa öne çıktı. S&P 500 trendi olumsuz olduğu için Visa’nın bir sonraki açılış hedefi yüzde 9,75’e indirildi.",
       "history": [],
       "trades": [],
       "contribution": {}
@@ -157,8 +179,10 @@
       },
       "cash": 1000.0,
       "positions": [],
-      "target": null,
-      "reason": "",
+      "target": {
+        "SPY": 1
+      },
+      "reason": "İlk ortak açılışta %0,10 maliyetle al ve tut. Brüt nakit temettüler nakitte kalır.",
       "history": [],
       "trades": [],
       "contribution": {}
@@ -179,8 +203,10 @@
       },
       "cash": 1000.0,
       "positions": [],
-      "target": null,
-      "reason": "",
+      "target": {
+        "QQQ": 1
+      },
+      "reason": "İlk ortak açılışta %0,10 maliyetle al ve tut. Brüt nakit temettüler nakitte kalır.",
       "history": [],
       "trades": [],
       "contribution": {}
