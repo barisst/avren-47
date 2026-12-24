@@ -1,23 +1,23 @@
 {
   "version": 2,
-  "date": "2026-12-23",
-  "next": "2026-12-24",
-  "time": "2026-12-24T14:41:40.107361+00:00",
-  "n": 7,
-  "signals": 1170,
-  "count": 12541,
-  "missed": true,
+  "date": "2026-12-24",
+  "next": "2026-12-28",
+  "time": "2026-12-24T22:38:04.518209+00:00",
+  "n": 8,
+  "signals": 1168,
+  "count": 12378,
+  "missed": false,
   "end": "2027-12-14",
   "books": {
     "A": {
       "name": "Yeni gelişmeler",
       "stats": {
-        "value": 1020.8792984071262,
+        "value": 1016.1980243663636,
         "dd": -0.014420598008140217,
-        "draw": -0.00830967502337221,
+        "draw": -0.012857102111013208,
         "fees": 0.7782499502943178,
         "count": 9,
-        "cashRate": 0.5909284159136233,
+        "cashRate": 0.5861536304319611,
         "win": 0.75,
         "pf": 4773.005045202317,
         "sharpe": null,
@@ -29,7 +29,7 @@
           "CASY",
           0.2022502289047709,
           759.0556284335235,
-          792.37,
+          783.73,
           "TemelTüketim",
           "İç mağaza benzer satışları iki çeyrek yatay veya negatif olur ve marj daralırsa değerlendir."
         ],
@@ -37,7 +37,7 @@
           "JBL",
           0.49862100733924386,
           291.29099999999994,
-          302.65,
+          300.94,
           "Teknoloji",
           "Yıllık düzeltilmiş EPS rehberi yüzde 10 veya daha fazla düşer ya da GAAP faaliyet kârlılığı zayıflarsa yeniden değerlendir."
         ],
@@ -45,13 +45,13 @@
           "MU",
           0.1919917103759494,
           798.67788,
-          771.03,
+          760.19,
           "Teknoloji",
           "Brüt marj yüzde 75 altına iner veya şirket gelir rehberini yüzde 10 düşürürse satışı değerlendir."
         ]
       ],
       "target": null,
-      "reason": "Karar süresi geçti. Yalnızca önceki onaylı hedefler ve kapanış değerleri işlendi. Yeni emir yok.",
+      "reason": "Bugün açılışta işlem olmadı. Micron’un mali raporu kâr beklentisini desteklediği için Micron, Jabil ve Casey’s pozisyonlarını koruduk. Sonraki açılış için yeni hedef yok.",
       "history": [
         [
           "2026-12-15",
@@ -80,6 +80,10 @@
         [
           "2026-12-23",
           1020.8792984071262
+        ],
+        [
+          "2026-12-24",
+          1016.1980243663636
         ]
       ],
       "trades": [
@@ -158,20 +162,20 @@
       ],
       "contribution": {
         "AVGO": 13.500036596850311,
-        "CASY": 6.7349503873966325,
-        "JBL": 5.952475192348437,
-        "MU": -5.308163769469001
+        "CASY": 4.987508409659415,
+        "JBL": 5.09983326979834,
+        "MU": -7.389353909944277
       }
     },
     "B": {
       "name": "Risk elemesi",
       "stats": {
-        "value": 1013.1914400769898,
+        "value": 1018.0712246283458,
         "dd": -0.01512079342414907,
         "draw": 0.0,
         "fees": 0.44979759108401224,
         "count": 3,
-        "cashRate": 0.5503385279809939,
+        "cashRate": 0.5490454937165308,
         "win": null,
         "pf": null,
         "sharpe": null,
@@ -183,7 +187,7 @@
           "COST",
           0.14465131099684267,
           1037.54651,
-          1046.57,
+          1051.81,
           "TemelTüketim",
           "Üyelik geliri büyümesi %3 altına düşer veya faaliyet kârı iki rapor gerilerse değerlendir."
         ],
@@ -191,7 +195,7 @@
           "GE",
           0.4434037095916999,
           338.47814,
-          356.07,
+          360.12,
           "Sanayi",
           "Gelir büyümesi tek haneye inerken üç aylık net kâr da yıllık düşerse değerlendir."
         ],
@@ -199,13 +203,13 @@
           "V",
           0.3497784447949082,
           429.0786499999999,
-          440.76,
+          447.41,
           "Finans",
           "Net gelir büyümesi tek haneye düşerken faaliyet marjı da iki rapor gerilerse değerlendir."
         ]
       ],
       "target": null,
-      "reason": "Karar süresi geçti. Yalnızca önceki onaylı hedefler ve kapanış değerleri işlendi. Yeni emir yok.",
+      "reason": "Bugün işlem olmadı. Risk değerlendirmesi Visa, Costco ve GE Aerospace’i korumayı destekledi. Sonraki açılış için yeni hedef yok.",
       "history": [
         [
           "2026-12-15",
@@ -234,6 +238,10 @@
         [
           "2026-12-23",
           1013.1914400769898
+        ],
+        [
+          "2026-12-24",
+          1018.0712246283458
         ]
       ],
       "trades": [
@@ -263,20 +271,20 @@
         ]
       ],
       "contribution": {
-        "COST": 1.3052596582669054,
-        "GE": 7.800295982617841,
-        "V": 4.085884436105024
+        "COST": 2.0632325278903623,
+        "GE": 9.59608100646423,
+        "V": 6.411911093991176
       }
     },
     "C": {
       "name": "Güvene göre dağılım",
       "stats": {
-        "value": 1011.1687061802821,
+        "value": 1015.9251484053295,
         "dd": -0.013338341502232898,
         "draw": 0.0,
         "fees": 0.4497975910840121,
         "count": 3,
-        "cashRate": 0.5505295951161757,
+        "cashRate": 0.5493552653304129,
         "win": null,
         "pf": null,
         "sharpe": null,
@@ -288,7 +296,7 @@
           "GE",
           0.27155428929223474,
           338.47813999999994,
-          356.07,
+          360.12,
           "Sanayi",
           "Gelir büyümesi tek haneye inerken üç aylık net kâr da yıllık düşerse değerlendir."
         ],
@@ -296,7 +304,7 @@
           "V",
           0.4119871800724093,
           429.0786499999999,
-          440.76,
+          447.41,
           "Finans",
           "Net gelir büyümesi tek haneye düşerken faaliyet marjı da iki rapor gerilerse değerlendir."
         ],
@@ -304,13 +312,13 @@
           "COST",
           0.1749871385367219,
           1037.54651,
-          1046.57,
+          1051.81,
           "TemelTüketim",
           "Üyelik geliri büyümesi %3 altına düşer veya faaliyet kârı iki rapor gerilerse değerlendir."
         ]
       ],
       "target": null,
-      "reason": "Karar süresi geçti. Yalnızca önceki onaylı hedefler ve kapanış değerleri işlendi. Yeni emir yok.",
+      "reason": "Bugün işlem olmadı. B ile aynı hisseler ve yüzde 55 nakit hedefi korunuyor. Visa ve Costco, GE Aerospace’ten daha yüksek ağırlıkta kaldı.",
       "history": [
         [
           "2026-12-15",
@@ -339,6 +347,10 @@
         [
           "2026-12-23",
           1011.1687061802821
+        ],
+        [
+          "2026-12-24",
+          1015.9251484053295
         ]
       ],
       "trades": [
@@ -368,17 +380,17 @@
         ]
       ],
       "contribution": {
-        "COST": 1.5789946947147313,
-        "GE": 4.777145039628508,
-        "V": 4.812566445938866
+        "COST": 2.4959273006471556,
+        "GE": 5.876939911262061,
+        "V": 7.552281193420401
       }
     },
     "D": {
       "name": "Momentum",
       "stats": {
-        "value": 1024.9421665604968,
+        "value": 1030.0454838683206,
         "dd": -0.01967493155702471,
-        "draw": -0.004498914879953353,
+        "draw": 0.0,
         "fees": 0.999000999000999,
         "count": 5,
         "cashRate": 0.0,
@@ -393,7 +405,7 @@
           "BRZE",
           4.284799481025087,
           46.676629999999996,
-          46.6,
+          46.69,
           "Teknoloji",
           "Birleşme feshedilir veya menkul kıymet işlemden kaldırılırsa derhal incele."
         ],
@@ -401,7 +413,7 @@
           "KOD",
           1.5428586857158286,
           129.62949999999998,
-          114.17,
+          114.09,
           "Sağlık",
           "Nakit bir yıllık faaliyet harcamasını karşılamazsa veya trend kırılırsa yeniden değerlendir."
         ],
@@ -409,7 +421,7 @@
           "LIND",
           4.945549500004946,
           40.4404,
-          40.36,
+          40.37,
           "DöngüselTüketim",
           "Birleşme feshedilir veya menkul kıymet işlemden kaldırılırsa derhal incele."
         ],
@@ -417,7 +429,7 @@
           "MRNA",
           0.863739407747708,
           231.55131999999995,
-          252.12,
+          250.86,
           "Sağlık",
           "Sonraki raporda faaliyet zararı dönerse veya D trendi kırılırsa yeniden değerlendir."
         ],
@@ -425,13 +437,13 @@
           "NTSK",
           5.939363846617117,
           33.67364,
-          39.02,
+          40.01,
           "Teknoloji",
           "Gelir artışı %15 altına iner veya nakit tüketimi yeniden hızlanırsa değerlendir."
         ]
       ],
       "target": null,
-      "reason": "Karar süresi geçti. Yalnızca önceki onaylı hedefler ve kapanış değerleri işlendi. Yeni emir yok.",
+      "reason": "21 seanslık gözden geçirme süresi dolmadı. Mevcut dağılım korunuyor.",
       "history": [
         [
           "2026-12-15",
@@ -460,6 +472,10 @@
         [
           "2026-12-23",
           1024.9421665604968
+        ],
+        [
+          "2026-12-24",
+          1030.0454838683206
         ]
       ],
       "trades": [
@@ -505,22 +521,22 @@
         ]
       ],
       "contribution": {
-        "BRZE": -0.32834418423092854,
-        "KOD": -23.851823851823816,
-        "LIND": -0.3976221798003846,
-        "MRNA": 17.765979481352176,
-        "NTSK": 31.753977294999913
+        "BRZE": 0.05728776906131347,
+        "KOD": -23.97525254668108,
+        "LIND": -0.34816668480034496,
+        "MRNA": 16.67766782759007,
+        "NTSK": 37.63394750315083
       }
     },
     "E": {
       "name": "Kalite ve değer",
       "stats": {
-        "value": 1014.7374234855029,
+        "value": 1018.053501021921,
         "dd": -0.006227814759482642,
         "draw": 0.0,
         "fees": 0.2999100269919024,
         "count": 2,
-        "cashRate": 0.6968102977614772,
+        "cashRate": 0.6956315654805292,
         "win": null,
         "pf": null,
         "sharpe": null,
@@ -532,7 +548,7 @@
           "V",
           0.349830895826318,
           429.0786499999999,
-          440.76,
+          447.41,
           "Finans",
           "Net gelir büyümesi tek haneye düşerken faaliyet marjı da iki rapor gerilerse değerlendir."
         ],
@@ -540,13 +556,13 @@
           "XOM",
           1.0099000807889764,
           148.633485,
-          159.18,
+          160.16,
           "Enerji",
           "Çeyrek net kâr 8 milyar USD altına iner ve nakit akışı bozulursa değerlendir."
         ]
       ],
       "target": null,
-      "reason": "Karar süresi geçti. Yalnızca önceki onaylı hedefler ve kapanış değerleri işlendi. Yeni emir yok.",
+      "reason": "Bugün işlem olmadı. ExxonMobil ve Visa’nın satış koşulları oluşmadı. Sonraki açılış için yeni hedef yok.",
       "history": [
         [
           "2026-12-15",
@@ -575,6 +591,10 @@
         [
           "2026-12-23",
           1014.7374234855029
+        ],
+        [
+          "2026-12-24",
+          1018.053501021921
         ]
       ],
       "trades": [
@@ -596,19 +616,19 @@
         ]
       ],
       "contribution": {
-        "V": 4.086497134960783,
-        "XOM": 10.650926350542152
+        "V": 6.412872592205809,
+        "XOM": 11.640628429715338
       }
     },
     "F": {
       "name": "Karma model",
       "stats": {
-        "value": 999.3037018926414,
+        "value": 999.5027511719755,
         "dd": -0.0027334751751941777,
-        "draw": -0.0016898934956519618,
+        "draw": -0.001491042128569653,
         "fees": 0.19554225213460236,
         "count": 3,
-        "cashRate": 0.847110341211833,
+        "cashRate": 0.8418043389366459,
         "win": null,
         "pf": null,
         "sharpe": null,
@@ -620,7 +640,7 @@
           "V",
           0.22894293459223006,
           429.05776547147633,
-          440.76,
+          447.41,
           "Finans",
           "Net gelir büyümesi tek haneye düşerken faaliyet marjı da iki rapor gerilerse değerlendir."
         ],
@@ -628,13 +648,21 @@
           "MU",
           0.12208682986201189,
           798.67788,
-          771.03,
+          760.19,
           "Teknoloji",
           "Brüt marj yüzde 75 altına iner veya şirket gelir rehberini yüzde 10 düşürürse satışı değerlendir."
         ]
       ],
-      "target": null,
-      "reason": "Karar süresi geçti. Yalnızca önceki onaylı hedefler ve kapanış değerleri işlendi. Yeni emir yok.",
+      "target": {
+        "V": 0.14285714285714285,
+        "ACN": 0.14285714285714285,
+        "BB": 0.14285714285714285,
+        "CDNA": 0.14285714285714285,
+        "GKOS": 0.14285714285714285,
+        "DRI": 0.14285714285714285,
+        "COST": 0.14285714285714285
+      },
+      "reason": "Bugün işlem olmadı. SPY trendi olumluya döndü ve karma sıralama değişti. Sonraki açılış için Micron’u satma, Visa’yı artırma ve Accenture, BlackBerry, CareDx, Glaukos, Darden ve Costco’yu ekleme hedefi var.",
       "history": [
         [
           "2026-12-15",
@@ -663,6 +691,10 @@
         [
           "2026-12-23",
           999.3037018926414
+        ],
+        [
+          "2026-12-24",
+          999.5027511719755
         ]
       ],
       "trades": [
@@ -692,19 +724,19 @@
         ]
       ],
       "contribution": {
-        "MU": -3.3754420216053194,
-        "V": 2.679143914246729
+        "MU": -4.698863257309519,
+        "V": 4.201614429285066
       }
     },
     "SPY": {
       "name": "S&P 500",
       "stats": {
-        "value": 1049.761804906924,
+        "value": 1058.0114173781722,
         "dd": -0.01892302947711888,
         "draw": 0.0,
         "fees": 0.9990009990009989,
         "count": 1,
-        "cashRate": 0.0018219256808207351,
+        "cashRate": 0.0019875049470441386,
         "win": null,
         "pf": null,
         "sharpe": null,
@@ -716,13 +748,13 @@
           "SPY",
           1.4248035356214774,
           701.8511499999998,
-          734.44,
+          740.23,
           "Endeks",
           "Al ve tut"
         ]
       ],
       "target": null,
-      "reason": "Karar süresi geçti. Yalnızca önceki onaylı hedefler ve kapanış değerleri işlendi. Yeni emir yok.",
+      "reason": "İlk ortak açılışta %0,10 maliyetle al ve tut. Brüt nakit temettüler nakitte kalır.",
       "history": [
         [
           "2026-12-15",
@@ -751,6 +783,10 @@
         [
           "2026-12-23",
           1049.761804906924
+        ],
+        [
+          "2026-12-24",
+          1058.0114173781722
         ]
       ],
       "trades": [
@@ -764,18 +800,18 @@
         ]
       ],
       "contribution": {
-        "SPY": 49.76180490692393
+        "SPY": 58.01141737817223
       }
     },
     "QQQ": {
       "name": "Nasdaq 100",
       "stats": {
-        "value": 1063.4586182034875,
+        "value": 1069.0702788706933,
         "dd": -0.01791235814960157,
-        "draw": -0.0010748394355526436,
+        "draw": 0.0,
         "fees": 0.9990009990009989,
         "count": 1,
-        "cashRate": 0.0007488973817018074,
+        "cashRate": 0.0008717759102093714,
         "win": null,
         "pf": null,
         "sharpe": null,
@@ -787,13 +823,13 @@
           "QQQ",
           1.567502979666414,
           637.95732,
-          677.26,
+          680.84,
           "Endeks",
           "Al ve tut"
         ]
       ],
       "target": null,
-      "reason": "Karar süresi geçti. Yalnızca önceki onaylı hedefler ve kapanış değerleri işlendi. Yeni emir yok.",
+      "reason": "İlk ortak açılışta %0,10 maliyetle al ve tut. Brüt nakit temettüler nakitte kalır.",
       "history": [
         [
           "2026-12-15",
@@ -822,6 +858,10 @@
         [
           "2026-12-23",
           1063.4586182034875
+        ],
+        [
+          "2026-12-24",
+          1069.0702788706933
         ]
       ],
       "trades": [
@@ -835,7 +875,7 @@
         ]
       ],
       "contribution": {
-        "QQQ": 63.458618203487354
+        "QQQ": 69.07027887069317
       }
     }
   },
